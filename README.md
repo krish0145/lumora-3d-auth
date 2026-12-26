@@ -18,6 +18,19 @@
 
 ---
 
+## 📸 Website Preview
+
+<div align="center">
+
+[![LUMORA Website Preview](preview.png)](https://krish0145.github.io/lumora-3d-auth/)
+
+*Click the image to explore the live website.*
+
+</div>
+
+---
+
+
 ## ✨ About
 
 LUMORA is a minimalist, interactive authentication interface
